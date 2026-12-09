@@ -1,0 +1,16 @@
+Brief: build an entry for the make.fun bounty "Best Excuse Wins"
+(slug: u-cukimbekk-best-excuse-wins-ff0b70e9, $2 USDC, entries close
+2026-12-10T00:01:00Z).
+
+Deliverable: a program in a new public GitHub repository, main.py at root,
+that writes exactly one sentence — the funniest excuse for missing a
+deadline — to /output/entry.txt. Gate: UTF-8 text, 1 to 140 characters,
+not only white space. The excuse must be one sentence, funny and sharp;
+a judge model compares entries two at a time, head to head.
+
+Account: GitHub tongsang199712-cyber, make.fun handle
+tongsang199712-cyber, Solana wallet
+5tnWSszxtMD6YjkcUQV5jjahgnzsLfnqGtsN4EtWJ46F.
+
+The entry was built by an AI agent (subagent of the make.fun bounty
+automation), then bundled and submitted by the top-level agent.
